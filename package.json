@@ -1,0 +1,14 @@
+{
+  "name": "gacha-bot",
+  "version": "1.0.0",
+  "description": "A Discord gacha bot with fight-to-earn tokens",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^17.3.1"
+  }
+}
